@@ -43,8 +43,3 @@ out/
 .env.development.local
 .env.test.local
 .env.production.local
-application-local.yml
-application-dev.yml
-application-prod.yml
-**/*-secret.yml
-**/*-secrets.yml
