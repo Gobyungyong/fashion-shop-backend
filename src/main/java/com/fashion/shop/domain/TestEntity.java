@@ -19,4 +19,8 @@ public class TestEntity {
     public TestEntity(String message) {
         this.message = message;
     }
+
+    public void updateMessage(String message){
+        this.message = message;
+    }
 }
